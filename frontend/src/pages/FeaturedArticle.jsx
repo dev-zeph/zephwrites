@@ -205,7 +205,7 @@ const FeaturedArticle = () => {
 
           <article className="prose prose-lg prose-gray max-w-none mb-12">
             <p className="text-xl text-gray-700 mb-6 leading-relaxed">
-              Mortality is my greatest treasure. A life where I am excited, or anxious of, or ultimately feel any emotion of anticipation — because I do not know what is next — is a gift.
+              Mortality is my greatest treasure. A life where I am excited, or anxious of, or ultimately feel any emotion of anticipation because I do not know what is next is a gift.
             </p>
 
             <p className="mb-6">
@@ -219,11 +219,11 @@ const FeaturedArticle = () => {
             <h2 className="text-2xl font-bold mt-8 mb-4">If Eternity Were True</h2>
 
             <p className="mb-6">
-              But even if the opposite were true — if I were eternal — if any form within me, perhaps my soul, were eternal, or if I am guided by a sentient, eternal being, wouldn't it mean that I have never made a "wrong decision"?
+              But even if the opposite were true; If any form within me, perhaps my soul, were eternal, or if I am guided by a sentient, eternal being, wouldn't it mean that I have never made a "wrong decision"?
             </p>
 
             <p className="mb-6">
-              The only feasible comprehension of eternity is that its time is non-linear — to the point of no beginning or end — an unending circular continuum, where the future is as much of a reference as the past, where I can see both the future and the past right here in the present.
+              The only feasible comprehension of eternity is that its time is non-linear, to the point of no beginning or end — a circular continuum, where the future is as much of a reference as the past, where I can see both the future and the past right here in the present.
             </p>
 
             <p className="mb-6">
@@ -235,7 +235,7 @@ const FeaturedArticle = () => {
             </p>
 
             <p className="mb-8">
-              Maybe before time began, I — or this sentient, eternal being — saw it all play out and chose it. Maybe my soul chose to love, even knowing one day I surely will lose. Maybe I chose this path of obstruction intentionally, even when I think I am unlucky to stumble.
+              Maybe before time began, I  saw it all play out and chose it. Maybe my soul chose to love, even knowing one day I surely will lose. Maybe I chose this path of obstruction intentionally, even when I think I am unlucky to stumble.
             </p>
 
             <p className="mb-8">
